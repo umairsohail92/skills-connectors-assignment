@@ -1,6 +1,6 @@
 # Skills & Connectors — Lecture 8 Assignment
 
-**Name:** [ADD YOUR NAME]
+**Name:** UMAIR SOHAIL
 
 ## Summary
 Five hands-on projects from the Skills & Connectors crash course: building a reusable Skill,
